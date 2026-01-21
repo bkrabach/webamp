@@ -1,0 +1,20 @@
+{
+  "include": ["src/python"],
+  "exclude": [
+    "**/node_modules",
+    "**/__pycache__",
+    ".venv",
+    "amplifier-core",
+    "amplifier-foundation",
+    "amplifier"
+  ],
+  "typeCheckingMode": "strict",
+  "pythonVersion": "3.12",
+  "pythonPlatform": "All",
+  "reportMissingImports": true,
+  "reportMissingTypeStubs": false,
+  "reportUnusedImport": "warning",
+  "reportUnusedVariable": "warning",
+  "strictListInference": true,
+  "strictDictionaryInference": true
+}
